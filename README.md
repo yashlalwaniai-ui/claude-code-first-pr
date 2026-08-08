@@ -1,6 +1,6 @@
 # Claude Code First PR
 
-A practice repo for shiping my first pull request with Claude Code.
+A practice repo for shipping my first pull request with Claude Code.
 
 ## What is this?
 
